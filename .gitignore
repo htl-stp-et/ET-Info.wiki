@@ -1,0 +1,23 @@
+/tmp/
+
+#Intellij
+.idea
+**/*.iml
+**/*.iws
+**/*.log
+
+#Maven
+**/target
+**/log
+
+# compilierte Programme
+**/*.war
+**/*.jar
+
+# jekyll Ausga
+Gemfile.lock
+_site
+.jekyll-cache
+
+# Wiki old
+# docs/wiki
